@@ -134,3 +134,12 @@ AuctionCloseIQ is a quantitative research and machine learning project.
 Model predictions are estimates and do not guarantee the final exchange closing price or trading outcomes.
 
 The project is intended for research and educational purposes and is not investment advice.
+
+
+## Research Implementation
+
+The complete research implementation, internal architecture, detailed diagrams, feature-engineering logic, model training and inference pipeline are maintained in a separate private repository.
+
+**Private Research Repository:** [AuctionCloseIQ Research](https://github.com/Manish927/auction-close-iq-research)
+
+Access to the private repository is restricted to authorized collaborators.
